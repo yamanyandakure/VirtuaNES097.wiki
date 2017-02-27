@@ -1,5 +1,7 @@
 Welcome to the VirtuaNES097 wiki!
 
+Original version (release 2007)
+
 VirtuaNES version 0.97 (Japanese)
 [virtuanes097j.zip](https://github.com/yamanyandakure/VirtuaNES097/files/803741/virtuanes097j.zip)
 
