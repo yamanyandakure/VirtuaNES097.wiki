@@ -1,6 +1,3 @@
-Welcome to the VirtuaNES097 wiki!
-
-
 ### Original version (release 2007)
 
 * VirtuaNES version 0.97 (Japanese)
